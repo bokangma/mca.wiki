@@ -1,5 +1,9 @@
 Welcome to the mca wiki!
 
+![](https://abu.sharepoint.com/:i:/s/DTM-CivicTech/EViURSmgRBREtogSbVQo8jIBcs6ampc-s9fSSjrf_3YrrA?e=wd2IyJ)
+
+![]("C:\Users\bokan\Downloads\20250308_141436.jpg")
+
 1.	Welcome screen
 Logo and app name
 Welcome information
