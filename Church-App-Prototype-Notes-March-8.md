@@ -4,8 +4,13 @@ Welcome to the mca wiki!
 
 ![]("C:\Users\bokan\Downloads\20250308_141436.jpg")
 
+file:///C:/Users/bokan/Downloads/20250308_141436.jpg
+
+
 1.	Welcome screen
 Logo and app name
+![20250308_141436](https://github.com/user-attachments/assets/22579dd1-9303-4b62-b9fe-aa882f2123bf)
+
 Welcome information
 Banner (public information and events only)
 Prompt to register or login
